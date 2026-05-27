@@ -1,0 +1,59 @@
+.psb-box {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    max-width: 520px;
+    margin: 20px auto;
+    color: #222;
+    font-family: sans-serif;
+}
+
+.psb-box h2 {
+    margin-bottom: 16px;
+    color: #111;
+}
+
+.psb-box label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+.psb-box span {
+    color: red;
+}
+
+.psb-box input,
+.psb-box select,
+.psb-box textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.psb-box textarea {
+    min-height: 80px;
+}
+
+.psb-box button {
+    margin-top: 18px;
+    padding: 10px;
+    width: 100%;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.psb-box button:hover {
+    background: #333;
+}
+
+#psb-response {
+    margin-top: 12px;
+    font-weight: 600;
+}
